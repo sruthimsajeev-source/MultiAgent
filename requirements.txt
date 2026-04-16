@@ -1,0 +1,9 @@
+crewai[litellm]
+litellm
+crewai[tools]
+atlassian-python-api
+streamlit
+python-dotenv
+langchain-groq
+playwright
+pytest-playwright
